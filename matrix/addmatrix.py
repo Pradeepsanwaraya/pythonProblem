@@ -92,10 +92,243 @@ else:
 
 
 
+s = input("Enter string: ")
+
+long = ""
+
+for i in range(1, len(s)):
+
+    sub = ""
+    end = ""
+
+    for j in range(i):
+        sub = sub + s[j]
+
+    for k in range(len(s)-len(sub), len(s)):
+        end = end + s[k]
+
+    if sub == end:
+        if len(sub) > len(long):
+            long = sub
+
+if long == "":
+    print("Not Found")
+else:
+    print("Longest Both End Substring:", long)
+
+s = input("Enter string: ")
+
+long = ""
+
+for i in range(1, len(s)):
+
+    sub = ""
+    end = ""
+
+    for j in range(i):
+        sub = sub + s[j]
+
+    for k in range(len(s)-len(sub), len(s)):
+        end = end + s[k]
+
+    if sub == end:
+        if len(sub) > len(long):
+            long = sub
+
+if long == "":
+    print("Not Found")
+else:
+    print("Longest Both End Substring:", long)
+
+s = input("Enter string: ")
+
+long = ""
+
+for i in range(1, len(s)):
+
+    sub = ""
+    end = ""
+
+    for j in range(i):
+        sub = sub + s[j]
+
+    for k in range(len(s)-len(sub), len(s)):
+        end = end + s[k]
+
+    if sub == end:
+        if len(sub) > len(long):
+            long = sub
+
+if long == "":
+    print("Not Found")
+else:
+    print("Longest Both End Substring:", long)
+
+s = input("Enter string: ")
+
+long = ""
+
+for i in range(1, len(s)):
+
+    sub = ""
+    end = ""
+
+    for j in range(i):
+        sub = sub + s[j]
+
+    for k in range(len(s)-len(sub), len(s)):
+        end = end + s[k]
+
+    if sub == end:
+        if len(sub) > len(long):
+            long = sub
+
+if long == "":
+    print("Not Found")
+else:
+    print("Longest Both End Substring:", long)
+
+s = input("Enter string: ")
+
+long = ""
+
+for i in range(1, len(s)):
+
+    sub = ""
+    end = ""
+
+    for j in range(i):
+        sub = sub + s[j]
+
+    for k in range(len(s)-len(sub), len(s)):
+        end = end + s[k]
+
+    if sub == end:
+        if len(sub) > len(long):
+            long = sub
+
+if long == "":
+    print("Not Found")
+else:
+    print("Longest Both End Substring:", long)
+
+s = input("Enter string: ")
+
+long = ""
+
+for i in range(1, len(s)):
+
+    sub = ""
+    end = ""
+
+    for j in range(i):
+        sub = sub + s[j]
+
+    for k in range(len(s)-len(sub), len(s)):
+        end = end + s[k]
+
+    if sub == end:
+        if len(sub) > len(long):
+            long = sub
+
+if long == "":
+    print("Not Found")
+else:
+    print("Longest Both End Substring:", long)
+
+r1 = int(input("Enter rows of matrix 1: "))
+c1 = int(input("Enter columns of matrix 1: "))
+
+r2 = int(input("Enter rows of matrix 2: "))
+c2 = int(input("Enter columns of matrix 2: "))
+
+if c1 != r2:
+    print("Matrix multiplication not possible")
+
+else:
+    A = []
+    B = []
+
+    print("Enter matrix 1:")
+    for i in range(r1):
+        row = []
+        for j in range(c1):
+            row.append(int(input()))
+        A.append(row)
+
+    print("Enter matrix 2:")
+    for i in range(r2):
+        row = []
+        for j in range(c2):
+            row.append(int(input()))
+        B.append(row)
+
+    result = []
+
+    for i in range(r1):
+        row = []
+        for j in range(c2):
+            total = 0
+            for k in range(c1):
+                total += A[i][k] * B[k][j]
+            row.append(total)
+        result.append(row)
+
+    print("Multiplication Result:")
+    for row in result:
+        print(row)
 
 
 
 
+
+
+n = int(input("Enter the size of matrix: "))
+
+matrix = []
+
+print("Enter matrix elements:")
+
+for i in range(n):
+    row = list(map(int, input().split()))
+    matrix.append(row)
+
+print("\nOriginal Matrix:")
+for row in matrix:
+    print(*row)
+
+main = []
+secondary = []
+
+for i in range(n):
+    main.append(matrix[i][i])
+    secondary.append(matrix[i][n-1-i])
+
+print("\nMain Diagonal Elements:")
+print(*main)
+
+print("\nSecondary Diagonal Elements:")
+print(*secondary)
+transpose = []
+
+for i in range(n):
+    row = []
+    for j in range(n):
+        row.append(matrix[j][i])
+    transpose.append(row)
+
+print("\nTranspose Matrix:")
+for row in transpose:
+    print(*row)
+
+for i in range(n):
+    temp = transpose[i][i]
+    transpose[i][i] = transpose[i][n-1-i]
+    transpose[i][n-1-i] = temp
+
+print("\nFinal Matrix After Diagonal Swapping:")
+for row in transpose:
+    print(*row)
 
 
 
@@ -311,6 +544,10 @@ else:
 #     for j in range(c):
 #         x=int(input("enter a element"))
 #         temp.append(x)
+
+
+
+
 #     B.append(temp)
 # r=len(A)
 # c=len(A[0])
